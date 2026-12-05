@@ -1,0 +1,50 @@
+COMBUSTOR CHALLENGES — PLAYER MOD
+=================================
+
+Requirements
+------------
+- Combustor (Steam). Tested against the installed build with Unity 6000.3.2f1.
+- MelonLoader 0.7.x installed in the game folder.
+- The game started once with MelonLoader so that MelonLoader/Il2CppAssemblies
+  exists (the mod is compiled against that build).
+
+Install
+-------
+1. Close Combustor.
+2. Copy CombustorChallenges.dll into:
+   ...\steamapps\common\EngineSimulator\Mods\
+3. Start the game and open:
+   ...\steamapps\common\EngineSimulator\MelonLoader\Latest.log
+   You should see: [Challenges] ready (backend=... player=... poll=...)
+
+Configure the backend
+---------------------
+Edit ...\EngineSimulator\UserData\MelonPreferences.cfg:
+
+[CombustorChallenges]
+BackendUrl = "https://your-backend.example.com"
+DisplayName = "YourName"
+PollSeconds = 30
+UploadCatalog = true
+Verbose = false
+ToggleKey = "F7"
+
+Use
+---
+- F7, the bottom-right CHALLENGES chip, or the pause menu opens the panel.
+- The panel shows the current weekly challenge, the server countdown, the rules,
+  objectives, live warnings and engine metrics.
+- FINISH asks for confirmation, captures a screenshot and uploads the engine
+  snapshot, metrics and rule report.
+- Warnings NEVER block construction. An administrator reviews every submission.
+
+Privacy
+-------
+The first launch creates a random install id and stores a player-scoped token in
+UserData\CombustorChallenges\player.json. No administrator credentials are
+stored in the mod.
+
+Uninstall
+---------
+Delete Mods\CombustorChallenges.dll. Optionally delete
+UserData\CombustorChallenges\ for a full reset.
