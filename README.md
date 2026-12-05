@@ -5,12 +5,11 @@ MelonLoader mod. It adds a **CHALLENGES** panel, warning-only rule checks and a
 FINISH flow that uploads a screenshot, the engine snapshot and a validation
 report for administrator review.
 
-- Administrator platform (backend + console):
-  https://github.com/schubak1pe/combustor-challenges-admin
+- Administrator platform: distributed privately to administrators.
 - Download: see **Releases** on this repository.
 
-> This repository contains **only the player mod**. The backend and administrator
-> console are in the admin repository.
+> This repository contains **only the player mod**. The administrator platform
+> (backend + console) is private and shared directly with administrators.
 
 ## Features
 
