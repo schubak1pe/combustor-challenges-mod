@@ -1,11 +1,11 @@
-# Combustor Challenges — Player Mod
+﻿# Combustor Challenges â€” Player Mod
 
 Weekly challenge campaign for **Combustor** (Steam app 5047230), implemented as a
 MelonLoader mod. It adds a **CHALLENGES** panel, warning-only rule checks and a
 FINISH flow that uploads a screenshot, the engine snapshot and a validation
 report for administrator review.
 
-- Administrator platform: distributed privately to administrators.
+- Administrator platform: maintained separately for administrators.
 - Download: see **Releases** on this repository.
 
 > This repository contains **only the player mod**. The administrator platform
@@ -91,4 +91,4 @@ See [docs/MOD.md](docs/MOD.md) for internals, configuration and troubleshooting.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT â€” see [LICENSE](LICENSE).
